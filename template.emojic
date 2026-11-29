@@ -288,14 +288,9 @@
 🏁🍇
   💭関数,closure一覧
 
-  💭文字列数列を数値型数列にして返すtolist by Un_titled
-  💭https://github.com/Rieul0406/Un_titled_Emojicode_Library/blob/main/io/tolist.emojic
+  💭文字列数列を数値型数列にして返すtolist
   🍇 s 🔡 ➡️ 🍨🐚🔢🍆
-    🔫 s 🔤 🔤❗️ ➡️ list
-    🆕🍨🐚🔢🍆❗️ ➡️ 🖍️🆕 res
-    🔂 x list 🍇
-      🐻 res 🍺🔢 x 10 ❗️❗️
-    🍉
+    🐰 🔫 s 🔤 🔤❗️  🍇 n 🔡 ➡️ 🔢 ↩️ 🍺🔢 n 10 ❗️ 🍉❗️ ➡️ res
     ↩️ res
   🍉 ➡️ tolist
 
